@@ -35,6 +35,33 @@
       }
     ]
   },
+  "bo-sac-100-240v-la-thu-it-ai-kiem-khi-mua-laptop-du-hoc-2026": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Bộ sạc 100-240V là thứ ít ai kiểm khi mua laptop du học 2026",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
+  "chenh-4-trieu-elitebook-8-g2i-co-hon-probook-4-g2i-ngoai-cai-vo": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Chênh 4 triệu, EliteBook 8 G2i có hơn ProBook 4 G2i ngoài cái vỏ?",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
+  "chi-45-trieu-mua-laptop-nam-2026-thi-mong-nhe-kho-long-co-do-hoa-khoe": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Chi 45 triệu mua laptop năm 2026 thì mỏng nhẹ khó lòng có đồ họa khỏe",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "cong-thunderbolt-usb4-cho-dev": {
     "featured": {
       "file": "featured.webp",
@@ -70,6 +97,15 @@
         "h": 660
       }
     ]
+  },
+  "dau-valorant-va-cs2-can-cpu-xung-cao-truoc-khi-tinh-den-card-do-hoa": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Đấu Valorant và CS2 cần CPU xung cao trước khi tính đến card đồ họa",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
   },
   "dell-pro-14-2025-lap-trinh": {
     "featured": {
@@ -555,6 +591,15 @@
       }
     ]
   },
+  "hdd-laptop-7mm-van-dung-chuan-sata-6gb-s-va-nghen-vi-do-tre-co-hoc": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: HDD laptop 7mm vẫn dùng chuẩn SATA 6Gb/s và nghẽn vì độ trễ cơ học",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "hp-elitebook-8-g2i-14-lap-trinh": {
     "featured": {
       "file": "featured.webp",
@@ -999,6 +1044,15 @@
       }
     ]
   },
+  "laptop-di-gap-khach-nam-2026-can-cong-chieu-thuc-te-hon-cau-hinh": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Laptop đi gặp khách năm 2026 cần cổng chiếu thực tế hơn cấu hình",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "man-hinh-16-10-va-do-phan-giai-khi-code": {
     "featured": {
       "file": "featured.webp",
@@ -1052,6 +1106,24 @@
         "h": 721
       }
     ]
+  },
+  "nguoi-dung-van-phong-tu-bat-benh-man-hinh-soc-qua-bai-test-hang": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Người dùng văn phòng tự bắt bệnh màn hình sọc qua bài test hãng",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
+  "nguoi-hay-di-chuyen-can-biet-cach-doc-so-gio-pin-mobilemark-30": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Người hay di chuyển cần biết cách đọc số giờ pin MobileMark 30",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
   },
   "npu-tren-laptop-dev-dung-duoc-gi": {
     "featured": {
@@ -1125,6 +1197,15 @@
       }
     ]
   },
+  "ssd-nvme-chay-nhanh-nhung-de-nong-tren-laptop-mong": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: SSD NVMe chạy nhanh nhưng dễ nóng trên laptop mỏng",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "tan-nhiet-khi-build-lau-tren-laptop": {
     "featured": {
       "file": "featured.webp",
@@ -1142,6 +1223,15 @@
         "h": 650
       }
     ]
+  },
+  "thanh-ram-ddr5-5600-cam-lech-bus-van-chay-nhung-bi-keo-tut-toc-do": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Thanh RAM DDR5-5600 cắm lệch bus vẫn chạy nhưng bị kéo tụt tốc độ",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
   },
   "thinkbook-14-g8-2025-lap-trinh": {
     "featured": {
@@ -1612,5 +1702,14 @@
         "h": 909
       }
     ]
+  },
+  "zenbook-duo-2026-chon-core-ultra-x7-thuc-dung-hon-ban-x9": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Zenbook Duo 2026 chọn Core Ultra X7 thực dụng hơn bản X9",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
   }
 }
