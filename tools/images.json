@@ -1161,6 +1161,15 @@
       }
     ]
   },
+  "phim-prtsc-tren-thinkpad-doi-cho-nhung-chup-man-hinh-van-rat-nhanh": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Phím PrtSc trên ThinkPad đổi chỗ nhưng chụp màn hình vẫn rất nhanh",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "pin-va-sac-laptop-dev-di-lam": {
     "featured": {
       "file": "featured.webp",
