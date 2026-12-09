@@ -17,6 +17,15 @@
       }
     ]
   },
+  "ban-windows-11-ltsc-24h2-cho-dung-thu-90-ngay-nhung-ken-nguoi-dung": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Bản Windows 11 LTSC 24H2 cho dùng thử 90 ngày nhưng kén người dùng",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "bao-mat-laptop-dev-tpm-van-tay": {
     "featured": {
       "file": "featured.webp",
