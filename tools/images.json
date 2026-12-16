@@ -1242,6 +1242,15 @@
       }
     ]
   },
+  "quen-mat-khau-windows-11-van-mo-duoc-nhung-tai-khoan-cuc-bo-kha-ket": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Quên mật khẩu Windows 11 vẫn mở được nhưng tài khoản cục bộ khá kẹt",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "ram-han-hay-ram-roi-cho-dev": {
     "featured": {
       "file": "featured.webp",
