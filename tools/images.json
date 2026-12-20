@@ -125,6 +125,15 @@
       }
     ]
   },
+  "core-ultra-7-255hx-hon-6-nhan-dang-chon-khi-thuong-xuyen-render": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Core Ultra 7 255HX hơn 6 nhân, đáng chọn khi thường xuyên render",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "cpu-u-h-hx-nao-hop-build-code": {
     "featured": {
       "file": "featured.webp",
