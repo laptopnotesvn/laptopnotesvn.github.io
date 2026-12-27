@@ -161,6 +161,15 @@
       }
     ]
   },
+  "cung-rtx-5060-gia-tri-thuc-te-nam-o-chip-man-hinh-va-muc-gia": {
+    "featured": {
+      "file": "featured.webp",
+      "alt": "Ảnh đại diện bài viết: Cùng RTX 5060, giá trị thực tế nằm ở chip, màn hình và mức giá",
+      "w": 1200,
+      "h": 750
+    },
+    "figures": []
+  },
   "dau-valorant-va-cs2-can-cpu-xung-cao-truoc-khi-tinh-den-card-do-hoa": {
     "featured": {
       "file": "featured.webp",
